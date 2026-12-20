@@ -122,27 +122,6 @@ select{background:var(--panel2);border:1px solid var(--line);border-radius:6px;p
 .st-known{background:#ffcf73;color:#2a1a07;box-shadow:0 0 18px #ffcf7333}
 .st-known.dark{background:#3a3f55;color:#e9e4f5;box-shadow:none}
 .st-known.lampon{background:#e9b866;color:#2a1a07}
-/* homes: each household gets its own wall shade and curtains, each flat its own furniture */
-.unit.st-known>*:not(.flags){position:relative;z-index:1}
-.unit.st-known::before{content:'';position:absolute;inset:0;z-index:0;pointer-events:none;background-repeat:no-repeat;background-image:var(--curt,none),var(--decor,none);background-size:100% 45%,auto 62%;background-position:0 0,50% 100%;opacity:.6}
-.unit.st-known.dark::before,.unit.st-known.lampon::before{opacity:.35}
-.unit.st-known.wall0:not(.dark){background:#ffcf73}
-.unit.st-known.wall1:not(.dark){background:#f7c08a}
-.unit.st-known.wall2:not(.dark){background:#f3d89a}
-.unit.st-known.wall3:not(.dark){background:#e9c27a}
-.unit.st-known.wall4:not(.dark){background:#ffd59a}
-.unit.st-known.wall5:not(.dark){background:#f0b97a}
-.unit.st-known.cur0{--curt:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20100%2060%27%20preserveAspectRatio%3D%27none%27%3E%3Cpath%20d%3D%27M0%200h18c-4%2010-8%2018-18%2022z%27%20fill%3D%27%23c0392b%27%20opacity%3D%27.85%27%2F%3E%3Cpath%20d%3D%27M100%200h-18c4%2010%208%2018%2018%2022z%27%20fill%3D%27%23c0392b%27%20opacity%3D%27.85%27%2F%3E%3Cpath%20d%3D%27M0%200h100%27%20stroke%3D%27%237a4a12%27%20stroke-width%3D%273%27%2F%3E%3C%2Fsvg%3E")}
-.unit.st-known.cur1{--curt:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20100%2060%27%20preserveAspectRatio%3D%27none%27%3E%3Cpath%20d%3D%27M0%200h18c-4%2010-8%2018-18%2022z%27%20fill%3D%27%232e9a8a%27%20opacity%3D%27.85%27%2F%3E%3Cpath%20d%3D%27M100%200h-18c4%2010%208%2018%2018%2022z%27%20fill%3D%27%232e9a8a%27%20opacity%3D%27.85%27%2F%3E%3Cpath%20d%3D%27M0%200h100%27%20stroke%3D%27%237a4a12%27%20stroke-width%3D%273%27%2F%3E%3C%2Fsvg%3E")}
-.unit.st-known.cur2{--curt:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20100%2060%27%20preserveAspectRatio%3D%27none%27%3E%3Cpath%20d%3D%27M0%200h18c-4%2010-8%2018-18%2022z%27%20fill%3D%27%235c6f8f%27%20opacity%3D%27.85%27%2F%3E%3Cpath%20d%3D%27M100%200h-18c4%2010%208%2018%2018%2022z%27%20fill%3D%27%235c6f8f%27%20opacity%3D%27.85%27%2F%3E%3Cpath%20d%3D%27M0%200h100%27%20stroke%3D%27%237a4a12%27%20stroke-width%3D%273%27%2F%3E%3C%2Fsvg%3E")}
-.unit.st-known.cur3{--curt:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20100%2060%27%20preserveAspectRatio%3D%27none%27%3E%3Cpath%20d%3D%27M0%200h18c-4%2010-8%2018-18%2022z%27%20fill%3D%27%238e7cc3%27%20opacity%3D%27.85%27%2F%3E%3Cpath%20d%3D%27M100%200h-18c4%2010%208%2018%2018%2022z%27%20fill%3D%27%238e7cc3%27%20opacity%3D%27.85%27%2F%3E%3Cpath%20d%3D%27M0%200h100%27%20stroke%3D%27%237a4a12%27%20stroke-width%3D%273%27%2F%3E%3C%2Fsvg%3E")}
-.unit.st-known.cur4{--curt:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20100%2060%27%20preserveAspectRatio%3D%27none%27%3E%3Cpath%20d%3D%27M0%200h18c-4%2010-8%2018-18%2022z%27%20fill%3D%27%234caf7a%27%20opacity%3D%27.85%27%2F%3E%3Cpath%20d%3D%27M100%200h-18c4%2010%208%2018%2018%2022z%27%20fill%3D%27%234caf7a%27%20opacity%3D%27.85%27%2F%3E%3Cpath%20d%3D%27M0%200h100%27%20stroke%3D%27%237a4a12%27%20stroke-width%3D%273%27%2F%3E%3C%2Fsvg%3E")}
-.unit.st-known.cur5{--curt:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20100%2060%27%20preserveAspectRatio%3D%27none%27%3E%3Cpath%20d%3D%27M0%200h18c-4%2010-8%2018-18%2022z%27%20fill%3D%27%23d96aa0%27%20opacity%3D%27.85%27%2F%3E%3Cpath%20d%3D%27M100%200h-18c4%2010%208%2018%2018%2022z%27%20fill%3D%27%23d96aa0%27%20opacity%3D%27.85%27%2F%3E%3Cpath%20d%3D%27M0%200h100%27%20stroke%3D%27%237a4a12%27%20stroke-width%3D%273%27%2F%3E%3C%2Fsvg%3E")}
-.unit.st-known.dec0{--decor:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20120%2050%27%20%3E%3Cg%20fill%3D%27none%27%20stroke%3D%27%237a4a12%27%20stroke-width%3D%272%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Cpath%20d%3D%27M8%2044v-14a4%204%200%200%201%204-4h40a4%204%200%200%201%204%204v14%27%2F%3E%3Cpath%20d%3D%27M4%2044v-10h8v10M52%2044v-10h8v10%27%2F%3E%3Cpath%20d%3D%27M12%2034h40%27%2F%3E%3Cpath%20d%3D%27M84%2044v-22M78%2044h12M74%2022h20l-4-10h-12z%27%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E")}
-.unit.st-known.dec1{--decor:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20120%2050%27%20%3E%3Cg%20fill%3D%27none%27%20stroke%3D%27%237a4a12%27%20stroke-width%3D%272%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Crect%20x%3D%2720%27%20y%3D%2714%27%20width%3D%2734%27%20height%3D%2720%27%20rx%3D%272%27%2F%3E%3Cpath%20d%3D%27M37%2034v4M14%2044h46v-6h-46z%27%2F%3E%3Cpath%20d%3D%27M84%2044v-24h22v24M84%2032h22M95%2020v24%27%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E")}
-.unit.st-known.dec2{--decor:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20120%2050%27%20%3E%3Cg%20fill%3D%27none%27%20stroke%3D%27%237a4a12%27%20stroke-width%3D%272%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Cpath%20d%3D%27M14%2030h40M18%2030v14M50%2030v14%27%2F%3E%3Cpath%20d%3D%27M66%2044v-12h10v12M62%2032h18%27%2F%3E%3Cpath%20d%3D%27M96%2044l6-18M102%2026a8%208%200%201%200%200.1%200M100%2044h8%27%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E")}
-.unit.st-known.dec3{--decor:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20120%2050%27%20%3E%3Cg%20fill%3D%27none%27%20stroke%3D%27%237a4a12%27%20stroke-width%3D%272%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Cpath%20d%3D%27M10%2024h36v20h-36zM10%2032h36%27%2F%3E%3Ccircle%20cx%3D%2722%27%20cy%3D%2718%27%20r%3D%275%27%2F%3E%3Cpath%20d%3D%27M22%2013v-3%27%2F%3E%3Cpath%20d%3D%27M66%2044v-26h30v26M66%2026h30M66%2034h30%27%2F%3E%3Cpath%20d%3D%27M74%2018v-6h14v6%27%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E")}
-.unit.st-known.lampon.wall0,.unit.st-known.lampon[class*=wall]{filter:brightness(.88)}
 .st-unknown{background:var(--dk,#141822);color:#5b6876}
 .st-unknown .q{font-family:var(--f-display);font-size:18px;color:#ffffff1f}
 .st-empty{background:#4b4f63;color:#e3e6ee}
@@ -338,6 +317,144 @@ button.trait{padding:0 5px;border-radius:4px}
 .say::after{content:"";position:absolute;left:var(--tail,50%);top:100%;margin-left:-5px;border:5px solid transparent;border-top:6px solid #111}
 @keyframes sayin{from{opacity:0;translate:0 4px}}
 @keyframes sayout{to{opacity:0}}
+/* ---------- dollhouse block ---------- */
+.sky-0{--win:#f3b98a;--lvlc:#5a554c}.sky-1{--win:#8cc4ee;--lvlc:#5a554c}.sky-3{--win:#141a3a;--lvlc:#cfc8b8}
+.sky-0,.sky-1{--fac:#cfc8b8;--slabc:#a9a292;--dk:#26231e}.sky-3{--fac:#77726a;--slabc:#5a564e;--dk:#0d0c0b}
+.floor{min-height:96px;box-shadow:inset 0 3px 0 #ffffff26,inset 0 -3px 0 #2f7f7a}
+.floor .lvl{color:var(--lvlc)}
+.unit{border-radius:2px;border:2px solid #0000;box-shadow:inset 0 0 0 2px #00000040;background:#111}
+.unit.sel{border-color:var(--lamp);box-shadow:0 0 0 1px var(--lamp),0 0 14px #f4b74088}
+.unit>*:not(.flags):not(.dh){position:relative;z-index:1}
+.unit .dh{position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+.dh-b{position:absolute;left:12%;right:12%;top:12%;bottom:26%;background:var(--wall)}
+.dh-b::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,#0000 0 14px,#00000012 14px 15px)}
+.dh-f{position:absolute;inset:0;clip-path:polygon(0 100%,100% 100%,88% 74%,12% 74%);background:repeating-linear-gradient(90deg,var(--wood) 0 18px,color-mix(in srgb,var(--wood) 78%,#000) 18px 20px)}
+.dh-c{position:absolute;inset:0;clip-path:polygon(0 0,100% 0,88% 12%,12% 12%);background:#1b1511}
+.dh-l{position:absolute;inset:0;clip-path:polygon(0 0,12% 12%,12% 74%,0 100%);background:color-mix(in srgb,var(--wall) 60%,#000)}
+.dh-r{position:absolute;inset:0;clip-path:polygon(100% 0,88% 12%,88% 74%,100% 100%);background:color-mix(in srgb,var(--wall) 70%,#000)}
+.dh-win{position:absolute;left:36%;width:26%;top:10%;height:44%;background:var(--win);border:2px solid #3b2014;box-shadow:inset 0 0 0 1px #0004}
+.dh-win::before,.dh-win::after{content:"";position:absolute;top:0;bottom:0;width:26%;background:var(--curt)}
+.dh-win::before{left:0}.dh-win::after{right:0}
+.sky-3 .dh-win{background:radial-gradient(circle at 60% 35%,#fff6d8 0 3px,#0000 4px),var(--win)}
+.dh-furn{position:absolute;left:12%;width:76%;bottom:16%;height:68%;overflow:visible}
+.dh-glow{position:absolute;inset:0;background:radial-gradient(ellipse at 70% 38%,#ffd79a70,#0000 62%);mix-blend-mode:screen;opacity:.3}
+.dh-shade{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 45%,#0000 40%,#0007 100%)}
+.sky-3 .dh-glow{opacity:1}.sky-3 .dh-shade{background:radial-gradient(ellipse at 66% 40%,#0000 26%,#000b 100%)}
+.st-known.lampon .dh-glow{opacity:.55;background:radial-gradient(ellipse at 70% 40%,#ffb45a66,#0000 55%)}
+.st-known.dark .dh-glow{opacity:0}.st-known.dark .dh-shade{background:#000a}
+.st-empty .dh-shade,.room-quarantine .dh-shade{background:radial-gradient(ellipse at 50% 45%,#0003 30%,#000a 100%)}
+.st-lost .dh{filter:saturate(.5) brightness(.7)}.st-lost .dh-shade{background:radial-gradient(ellipse at 50% 50%,#2a4a1a55,#000c 90%)}
+.st-gutted .dh{filter:grayscale(.6) brightness(.75)}
+.room-sickbay .dh-glow{background:radial-gradient(ellipse at 50% 40%,#c8ffe070,#0000 65%)}
+.room-garden .dh-glow{background:radial-gradient(ellipse at 50% 20%,#fff3b070,#0000 60%)}
+/* closed doors: what you see from the corridor */
+.dh-front{background:linear-gradient(#45414d,#2e2b34)}
+.sky-3 .dh-front{background:linear-gradient(#25232b,#18171c)}
+.dh-gate{position:absolute;left:9%;width:26%;top:14%;bottom:0;background:repeating-linear-gradient(90deg,#1a181e 0 3px,#0000 3px 8px),#141218;border:2px solid #5a5664}
+.dh-fwin{position:absolute;left:44%;right:9%;top:18%;height:40%;background:repeating-linear-gradient(0deg,#3a3743 0 3px,#0000 3px 8px),#0e1020;border:3px solid #5a5664}
+.dh-front.danger .dh-fwin{background:repeating-linear-gradient(0deg,#3a1414 0 3px,#0000 3px 8px),#6a1010;box-shadow:0 0 14px #c0392b88;animation:dpulse 1.4s ease-in-out infinite}
+@keyframes dpulse{50%{box-shadow:0 0 4px #c0392b44}}
+.dh-planks{position:absolute;inset:8% 6%;background:linear-gradient(28deg,#0000 44%,#8a6a4a 44% 56%,#0000 56%),linear-gradient(-28deg,#0000 44%,#7a5a3a 44% 56%,#0000 56%)}
+/* labels on the flats */
+.unit .uid{align-self:flex-start;background:#000a;color:#e9dfc8;padding:1px 4px;border-radius:2px;font-size:9px;opacity:1}
+.unit .unm{align-self:flex-start;max-width:100%;background:linear-gradient(#e9c46a,#b98a3c);color:#2a1c12;padding:1px 5px;border-radius:2px;box-shadow:0 1px 0 #6b5524,0 1px 5px #0007;font-size:11px}
+.unit .unm span{color:#2a1c12}
+.st-unknown .unm,.st-sealed .unm,.st-danger .unm,.st-lost .unm,.st-gutted .unm,.st-empty .unm{background:linear-gradient(#a9a9b2,#77777f);color:#16151a;box-shadow:0 1px 0 #444}
+.st-danger .unm{background:linear-gradient(#e07b6a,#a83a2a);color:#fff}
+.st-lost .unm{background:linear-gradient(#9cc35a,#5e7f30);color:#10140a}
+.unit .small{align-self:flex-start;max-width:100%;background:#000b;color:#fff;padding:0 4px;border-radius:2px;font-size:10px}
+.unit .q{position:absolute!important;right:12%;bottom:12%;font-family:var(--f-display);font-size:18px;color:#ffffff33}
+.unit .flags{z-index:2;filter:drop-shadow(0 1px 1px #000)}
+/* lift shaft */
+.core{background:repeating-linear-gradient(45deg,#2a2620 0 2px,#0000 2px 11px),repeating-linear-gradient(-45deg,#2a2620 0 2px,#0000 2px 11px),#0c0b0e;box-shadow:inset 0 0 0 2px #3a3530}
+.lnum{font-family:var(--f-display);font-size:11px;color:#ffb44a;text-shadow:0 0 6px #ffb44a}
+.lnum.off{color:#4a453c;text-shadow:none}
+.lift.car{width:70%;height:78%;border-radius:2px;background:linear-gradient(#5a3a22,#3a2414);border:2px solid #c9a24a;box-shadow:0 0 16px #ffcf9655;display:block}
+.lift.car::before{content:"";display:block;margin:3px;height:5px;background:#ffe1a8;box-shadow:0 0 8px #ffe1a8}
+.floor.lost .core{background:#16201a}
+/* roof */
+.roof-slab{height:14px;background:linear-gradient(var(--fac),var(--slabc));box-shadow:0 -14px 0 -11px #3a3530,0 -6px 0 -4px #3a3530}
+.sky-3 .blkno{color:#ffd98a;text-shadow:0 0 12px #ffb44a,0 0 2px #fff}
+/* void deck */
+.voiddeck{min-height:100px}
+.vd-in{background:linear-gradient(#26232b,#19181d) !important;overflow:hidden}
+.sky-0 .vd-in,.sky-1 .vd-in{background:linear-gradient(#56535a,#3a383e) !important}
+.vd-in::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0000 0 24%,#bdb6a6 24% 26.5%,#0000 26.5% 61%,#bdb6a6 61% 63.5%,#0000 63.5%);opacity:.8}
+.vd-floor{position:absolute;left:0;right:0;bottom:0;height:9px;background:repeating-linear-gradient(90deg,#8a867e 0 26px,#77736c 26px 28px)}
+.vd-lb{position:absolute;left:4%;bottom:9px;width:16%;max-width:96px;height:44px;background:repeating-linear-gradient(90deg,#8a9aa6 0 13px,#6b7a86 13px 15px),#7a8a96;border:2px solid #3e4a54}
+.vd-lb::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,#0000 0 9px,#3e4a5480 9px 11px)}
+.vd-bike{position:absolute;left:21%;bottom:8px;width:48px;height:28px}
+.vd-shut{position:absolute;right:3%;bottom:9px;width:28%;height:calc(70% * var(--hp) + 8%);background:repeating-linear-gradient(0deg,#7d7a74 0 5px,#5e5b56 5px 7px);border:2px solid #3a3836;border-bottom:0}
+.vd-in .shutter,.vd-in .vd-label{position:relative;z-index:1}
+.vd-in .vd-label{align-self:flex-start;background:#000a;padding:1px 6px;border-radius:2px;font-size:11px;color:#e9dfc8}
+.vd-in .shutter{align-self:flex-start;background:#000a;padding:2px 6px;border-radius:2px}
+.vd-in.lost::before{opacity:.3}
+.vdspr{position:absolute!important;left:30%;bottom:7px;height:44px;max-width:38%;z-index:2}
+@media (max-width:560px){.vd-bike{display:none}.vdspr{left:24%;max-width:44%}}
+/* peg dolls */
+.sp.doll{width:16px;height:40px;background:none;scale:1;image-rendering:auto;transform-origin:50% 100%;animation:wander var(--d) ease-in-out var(--dl) infinite,dbob var(--w) ease-in-out var(--dlw) infinite alternate}
+.sp.doll.mad{animation:wander var(--d) linear var(--dl) infinite,shake .18s linear infinite}
+.sp.doll.hurt{filter:none}
+@keyframes dbob{to{translate:0 -1.5px}}
+.doll b,.zd b{position:absolute;display:block}
+.doll .lg,.zd .lg{left:3px;bottom:0;width:10px;height:11px;background:var(--bt);border-radius:0 0 3px 3px}
+.doll .bd,.zd .bd{left:1px;bottom:9px;width:14px;height:18px;background:var(--tp);border-radius:7px 7px 3px 3px;box-shadow:inset -3px 0 0 #0002}
+.doll .hd,.zd .hd{left:2px;bottom:26px;width:12px;height:12px;border-radius:50%;background:var(--sk);box-shadow:inset -2px -2px 0 #0002}
+.doll .hr,.zd .hr{left:1.5px;bottom:32px;width:13px;height:7px;border-radius:7px 7px 2px 2px;background:var(--hr)}
+.doll .hr.long{bottom:23px;height:16px;clip-path:polygon(0 0,100% 0,100% 100%,84% 100%,84% 40%,16% 40%,16% 100%,0 100%)}
+.doll .hr.bun::after{content:"";position:absolute;left:3.5px;top:-4px;width:6px;height:6px;border-radius:50%;background:var(--hr)}
+.sp.doll::before{left:6px;top:-9px}
+.sp.doll::after{left:-1px;bottom:-3px;width:18px;height:5px;opacity:.9}
+.doll.kid{scale:.72}
+/* hats tell you the job */
+.doll .hat{z-index:1}
+.doll .hat.band{left:1.5px;bottom:33px;width:13px;height:3px;background:#d9534f}
+.doll .hat.cap{left:1px;bottom:34px;width:13px;height:5px;border-radius:6px 6px 0 0;background:#4a90d9}
+.doll .hat.cap::after{content:"";position:absolute;left:9px;bottom:0;width:7px;height:2px;background:#2f6fb5}
+.doll .hat.med{left:2px;bottom:35px;width:12px;height:5px;border-radius:3px 3px 0 0;background:#fff;box-shadow:inset 0 0 0 1px #ccc}
+.doll .hat.med::after{content:"";position:absolute;left:4px;top:1px;width:4px;height:3px;background:#c0392b}
+.doll .hat.hard{left:0;bottom:34px;width:16px;height:6px;border-radius:8px 8px 1px 1px;background:#f2c12e}
+.doll .hat.straw{left:-3px;bottom:34px;width:22px;height:3px;border-radius:2px;background:#d9b45e}
+.doll .hat.straw::after{content:"";position:absolute;left:6px;bottom:2px;width:10px;height:4px;border-radius:4px 4px 0 0;background:#c9a24a}
+.doll .hat.flat{left:1px;bottom:35px;width:14px;height:4px;border-radius:4px 4px 1px 1px;background:#6b4a2e}
+.doll .hat.helm,.zd .hat.helm{left:.5px;bottom:33px;width:15px;height:7px;border-radius:8px 8px 1px 1px;background:#5f6b5a;box-shadow:inset 0 -1px 0 #3a4236}
+.doll .hat.pot{left:1px;bottom:33px;width:14px;height:6px;border-radius:2px 2px 1px 1px;background:#6a6a6a}
+.doll .hat.pot::after{content:"";position:absolute;right:-5px;top:2px;width:5px;height:2px;background:#333}
+.doll .redx{left:5px;bottom:16px;width:6px;height:6px;background:linear-gradient(#c0392b,#c0392b) center/2px 6px no-repeat,linear-gradient(#c0392b,#c0392b) center/6px 2px no-repeat,#fff;border-radius:1px}
+.doll .bino{left:7px;bottom:29px;width:9px;height:4px;border-radius:2px;background:#111;box-shadow:0 0 0 1px #444}
+/* armour */
+.doll .av.vest{left:1px;bottom:12px;width:14px;height:14px;border-radius:5px 5px 2px 2px;background:#4b5563;box-shadow:inset 0 -2px 0 #2f3640}
+.doll .av.mj{left:1px;bottom:12px;width:14px;height:14px;border-radius:4px;background:repeating-linear-gradient(90deg,#f4f4ee 0 4px,#2f7f5a 4px 5px),#f4f4ee}
+.doll .sh.riot{left:-6px;bottom:5px;width:8px;height:22px;border-radius:2px;background:#a9c6e8b0;border:1px solid #6b7a86}
+.doll .sh.wok{left:-7px;bottom:11px;width:12px;height:12px;border-radius:50%;background:radial-gradient(#555,#222);border:1px solid #666}
+/* weapons in the right hand */
+.doll .wp{z-index:2}
+.doll .wp.spear,.doll .wp.pole,.doll .wp.axe,.doll .wp.hoe{left:15px;bottom:3px;width:2px;height:36px;background:#a0805a}
+.doll .wp.pole{background:#a9b0b8}
+.doll .wp.spear::after{content:"";position:absolute;left:-2px;top:-6px;border:3px solid #0000;border-bottom:6px solid #d8d8d8}
+.doll .wp.axe::after{content:"";position:absolute;left:1px;top:0;width:5px;height:8px;background:#c9ced4;border-radius:0 4px 4px 0}
+.doll .wp.hoe{height:30px}.doll .wp.hoe::after{content:"";position:absolute;left:-1px;top:-2px;width:7px;height:4px;background:#8a8f96}
+.doll .wp.blade{left:14px;bottom:13px;width:3px;height:12px;background:#dcdcdc;rotate:22deg;border-radius:2px 2px 0 0}
+.doll .wp.blade::after{content:"";position:absolute;left:-0.5px;bottom:-4px;width:4px;height:4px;background:#5e3f28}
+.doll .wp.club{left:14px;bottom:12px;width:3px;height:14px;background:#3a3a3a;rotate:16deg;border-radius:2px}
+.doll .wp.gun{left:5px;bottom:18px;width:18px;height:3px;background:#222}
+.doll .wp.gun::after{content:"";position:absolute;left:-2px;top:0;width:5px;height:5px;background:#5e3f28}
+.doll .wp.bow{left:6px;bottom:19px;width:16px;height:2px;background:#6b4a2e}
+.doll .wp.bow::after{content:"";position:absolute;right:-2px;top:-6px;width:4px;height:12px;border:2px solid #3a3a3a;border-left:0;border-radius:0 6px 6px 0}
+.doll .wp.sling{left:14px;bottom:15px;width:6px;height:6px;border:2px solid #8a6a4a;border-radius:50%}
+.doll .wp.ext{left:13px;bottom:9px;width:5px;height:11px;border-radius:2px;background:#c0392b}
+.doll .cane{left:15px;bottom:0;width:2px;height:22px;background:#6b4a2e}
+/* condition */
+.doll .bandage{left:2px;bottom:31px;width:12px;height:3px;background:#f2f2f2;z-index:2}
+.doll .bandage::after{content:"";position:absolute;left:7px;top:0;width:3px;height:3px;background:#c0392b}
+.doll .star{left:3.5px;bottom:41px;width:9px;height:9px;background:#ffcc33;clip-path:polygon(50% 0,61% 35%,98% 35%,68% 57%,79% 91%,50% 70%,21% 91%,32% 57%,2% 35%,39% 35%);filter:drop-shadow(0 0 2px #000)}
+.sky-3 .unit .sp.doll,.room-sickbay .sp.doll.patient{animation:none;rotate:-90deg;bottom:-6px}
+/* zombies */
+.zz.zd{display:inline-block;position:relative;width:16px;height:40px;background:none;scale:1;margin:0 4px;vertical-align:bottom;--sk:#8fb35a;--hr:#2a2a20;animation:shamble 3s ease-in-out infinite}
+.zd .za{left:9px;bottom:20px;width:13px;height:4px;border-radius:2px;background:var(--sk);box-shadow:0 5px 0 var(--sk)}
+.zd .ze{left:8px;bottom:31px;width:5px;height:2px;background:#c0392b;box-shadow:0 0 3px #c0392b}
+.zd.fat .bd{left:-1px;width:18px}
+.zd .bd{background:linear-gradient(170deg,var(--tp) 70%,#0000 70%),linear-gradient(#5a1a1a,#5a1a1a)}
 #title{position:fixed;inset:0;z-index:60;background:radial-gradient(ellipse at 50% 120%,#3b2b18,var(--night) 60%);overflow:auto;padding-block:max(32px,env(safe-area-inset-top,0px));padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
 .t-inner{max-width:640px;margin:0 auto;display:flex;flex-direction:column;gap:18px}
 .t-logo{font-family:var(--f-display);font-size:clamp(34px,9vw,64px);line-height:.95;color:var(--facade);text-wrap:balance}
@@ -1944,21 +2061,70 @@ function outfitClass(row,look,inf){
   const cv=document.createElement('canvas');cv.width=W;cv.height=CH;cv.getContext('2d').putImageData(out,0,0);
   OUTFIT.css.sheet.insertRule('.sp.'+key+'{background-image:url('+cv.toDataURL()+');background-position-y:0!important}',OUTFIT.css.sheet.cssRules.length);
   OUTFIT.done.add(key);return key}
+// ---------- dollhouse: flats are rooms you look into, residents are peg dolls ----------
+const DH_WALL=[['#b86b5a','#7a5233'],['#5a7fa8','#6b4a2e'],['#7aa37a','#8a6040'],['#c9a24a','#5e3f28'],['#8e6aa8','#704a30'],['#c96a3a','#6b4a2e']];
+const DH_CURT=['#c0392b','#2e9a8a','#5c6f8f','#8e7cc3','#4caf7a','#d96aa0'];
+const DH_ROOM={workshop:['#5d6b82','#5a5148'],sickbay:['#d8efe9','#a9b8b4'],quarantine:['#50555c','#3a3d42'],depot:['#6b6258','#4a4038'],kopi:['#c98a4f','#6b4a2e'],garden:['#5f8f5a','#6b4a2e'],empty:['#8f8a80','#6b6258'],gutted:['#4a4844','#3a3836'],lost:['#2f3a2a','#22281f']};
+const FURN={
+ sofa:'<rect x="10" y="70" width="90" height="26" rx="6" fill="#8c2a33"/><rect x="10" y="56" width="90" height="20" rx="6" fill="#a8414a"/><rect x="4" y="62" width="14" height="34" rx="5" fill="#7b2f3a"/><rect x="92" y="62" width="14" height="34" rx="5" fill="#7b2f3a"/><rect x="14" y="96" width="5" height="8" fill="#2a1c12"/><rect x="92" y="96" width="5" height="8" fill="#2a1c12"/>',
+ lamp:'<rect x="150" y="40" width="4" height="62" fill="#2a1c12"/><path d="M138,40 h28 l-6,-22 h-16z" fill="#f0cf7c"/><rect x="142" y="100" width="20" height="4" fill="#2a1c12"/>',
+ tv:'<rect x="30" y="74" width="100" height="30" fill="#5e3f28"/><rect x="34" y="78" width="44" height="8" fill="#4a3020"/><rect x="45" y="30" width="70" height="42" rx="3" fill="#111"/><rect x="49" y="34" width="62" height="34" fill="#3d6a8a"/><rect x="49" y="58" width="62" height="10" fill="#c0392b" opacity=".85"/>',
+ shelf:'<rect x="150" y="20" width="44" height="84" fill="#6b4a2e"/><rect x="150" y="44" width="44" height="3" fill="#3b2014"/><rect x="150" y="64" width="44" height="3" fill="#3b2014"/><rect x="150" y="84" width="44" height="3" fill="#3b2014"/><rect x="154" y="30" width="6" height="14" fill="#c9a24a"/><rect x="162" y="32" width="5" height="12" fill="#e9dfc8"/><rect x="160" y="50" width="6" height="14" fill="#8e2a3a"/><rect x="170" y="52" width="5" height="12" fill="#e9dfc8"/><rect x="166" y="70" width="6" height="14" fill="#2f7f7a"/>',
+ bed:'<rect x="10" y="62" width="110" height="34" rx="4" fill="#6b4a2e"/><rect x="14" y="58" width="102" height="18" rx="4" fill="#e9dfc8"/><rect x="40" y="54" width="76" height="24" rx="4" fill="#b9566c"/><rect x="44" y="58" width="9" height="16" fill="#f0cf7c" opacity=".55"/><rect x="62" y="58" width="9" height="16" fill="#f0cf7c" opacity=".55"/><rect x="80" y="58" width="9" height="16" fill="#f0cf7c" opacity=".55"/><rect x="98" y="58" width="9" height="16" fill="#f0cf7c" opacity=".55"/><rect x="16" y="50" width="24" height="12" rx="4" fill="#fff6f2"/><rect x="6" y="36" width="8" height="68" fill="#5e3f28"/>',
+ fan:'<rect x="160" y="50" width="4" height="52" fill="#ccc"/><circle cx="162" cy="44" r="16" fill="none" stroke="#ddd" stroke-width="2"/><circle cx="162" cy="44" r="4" fill="#ddd"/><rect x="152" y="100" width="20" height="4" fill="#999"/>',
+ table:'<rect x="40" y="62" width="80" height="6" fill="#8a6040"/><rect x="46" y="68" width="5" height="36" fill="#6b4a2e"/><rect x="110" y="68" width="5" height="36" fill="#6b4a2e"/><rect x="20" y="70" width="18" height="4" fill="#6b4a2e"/><rect x="20" y="52" width="4" height="52" fill="#6b4a2e"/><circle cx="70" cy="56" r="7" fill="#e9dfc8"/><circle cx="92" cy="57" r="5" fill="#c9a24a"/>',
+ altar:'<rect x="140" y="40" width="54" height="64" fill="#8e2a3a"/><rect x="144" y="44" width="46" height="24" fill="#b45a46"/><circle cx="167" cy="56" r="7" fill="#f0cf7c"/><rect x="150" y="34" width="4" height="8" fill="#ff7a3a"/><rect x="180" y="34" width="4" height="8" fill="#ff7a3a"/>',
+ bench:'<rect x="14" y="60" width="124" height="8" fill="#8a6040"/><rect x="20" y="68" width="6" height="36" fill="#5e3f28"/><rect x="126" y="68" width="6" height="36" fill="#5e3f28"/><rect x="34" y="50" width="16" height="10" fill="#c0392b"/><rect x="58" y="54" width="34" height="6" fill="#9aa0a8"/><rect x="100" y="46" width="10" height="14" fill="#3a3a3a"/><rect x="24" y="80" width="104" height="4" fill="#5e3f28"/>',
+ pegboard:'<rect x="144" y="12" width="52" height="48" fill="#a0805a"/><rect x="150" y="18" width="3" height="20" fill="#555"/><rect x="146" y="16" width="12" height="5" fill="#555"/><rect x="164" y="18" width="20" height="4" fill="#9aa0a8"/><rect x="164" y="30" width="16" height="3" fill="#c0392b"/><circle cx="186" cy="44" r="5" fill="none" stroke="#555" stroke-width="2"/><rect x="152" y="66" width="36" height="38" fill="#5d6b82"/><rect x="156" y="72" width="28" height="3" fill="#3a4050"/><rect x="156" y="84" width="28" height="3" fill="#3a4050"/>',
+ beds2:'<rect x="6" y="72" width="80" height="16" fill="#e9eef0"/><rect x="6" y="66" width="18" height="10" rx="3" fill="#fff"/><rect x="8" y="88" width="4" height="16" fill="#8a9a9a"/><rect x="80" y="88" width="4" height="16" fill="#8a9a9a"/><rect x="110" y="72" width="80" height="16" fill="#e9eef0"/><rect x="110" y="66" width="18" height="10" rx="3" fill="#fff"/><rect x="112" y="88" width="4" height="16" fill="#8a9a9a"/><rect x="184" y="88" width="4" height="16" fill="#8a9a9a"/><rect x="94" y="30" width="3" height="74" fill="#9aa"/><rect x="90" y="30" width="12" height="12" rx="3" fill="#cfe8f0"/><rect x="88" y="6" width="24" height="18" fill="#fff"/><rect x="97" y="8" width="6" height="14" fill="#c0392b"/><rect x="92" y="12" width="16" height="6" fill="#c0392b"/>',
+ steeldoor:'<rect x="66" y="10" width="68" height="94" fill="#7d8698"/><rect x="70" y="14" width="60" height="86" fill="#8f98aa"/><rect x="122" y="54" width="6" height="12" fill="#3a4050"/><rect x="70" y="14" width="60" height="8" fill="#f2c12e"/><rect x="74" y="14" width="8" height="8" fill="#222"/><rect x="90" y="14" width="8" height="8" fill="#222"/><rect x="106" y="14" width="8" height="8" fill="#222"/><rect x="122" y="14" width="8" height="8" fill="#222"/><rect x="6" y="84" width="50" height="8" fill="#5a5f66"/><rect x="8" y="92" width="4" height="12" fill="#3a3d42"/><rect x="50" y="92" width="4" height="12" fill="#3a3d42"/>',
+ scrap:'<path d="M10,104 L30,66 L52,80 L70,58 L96,84 L110,104z" fill="#6d6a64"/><path d="M24,104 L40,78 L60,92 L80,74 L98,104z" fill="#8a6a4a"/><rect x="40" y="70" width="40" height="5" fill="#9aa0a8" transform="rotate(-18 60 72)"/><rect x="130" y="64" width="40" height="40" fill="#a0805a"/><path d="M130,64 L170,104 M170,64 L130,104" stroke="#6b4a2e" stroke-width="4"/><rect x="150" y="36" width="34" height="28" fill="#b08968"/>',
+ counter:'<rect x="8" y="60" width="96" height="44" fill="#6b4a2e"/><rect x="6" y="54" width="100" height="8" fill="#8a6040"/><rect x="20" y="44" width="10" height="10" fill="#f4f4ee"/><rect x="38" y="44" width="10" height="10" fill="#f4f4ee"/><rect x="60" y="36" width="20" height="18" rx="3" fill="#c0c4c8"/><rect x="24" y="10" width="60" height="18" fill="#2a1c12"/><text x="54" y="24" text-anchor="middle" font-family="Bungee,sans-serif" font-size="13" fill="#f0cf7c">KOPI</text><circle cx="160" cy="74" r="20" fill="#8a6040"/><rect x="157" y="74" width="6" height="30" fill="#5e3f28"/><rect x="128" y="86" width="12" height="18" fill="#5e3f28"/><rect x="180" y="86" width="12" height="18" fill="#5e3f28"/>',
+ planters:'<rect x="6" y="80" width="86" height="24" fill="#8a6040"/><rect x="108" y="80" width="86" height="24" fill="#8a6040"/><circle cx="20" cy="74" r="10" fill="#4caf7a"/><circle cx="40" cy="70" r="12" fill="#3f8a4a"/><circle cx="62" cy="74" r="10" fill="#4caf7a"/><circle cx="80" cy="72" r="9" fill="#5fbf6f"/><circle cx="122" cy="72" r="11" fill="#3f8a4a"/><circle cx="144" cy="74" r="10" fill="#4caf7a"/><circle cx="166" cy="70" r="12" fill="#5fbf6f"/><circle cx="184" cy="75" r="8" fill="#3f8a4a"/><rect x="40" y="4" width="120" height="6" fill="#f0e6c8"/>',
+ box:'<rect x="120" y="76" width="34" height="28" fill="#a0805a"/><path d="M120,76 L137,84 L154,76" stroke="#6b4a2e" stroke-width="2" fill="none"/><rect x="40" y="70" width="4" height="34" fill="#6b4a2e"/><rect x="40" y="70" width="20" height="4" fill="#6b4a2e"/><rect x="56" y="70" width="4" height="34" fill="#6b4a2e"/>',
+ pipes:'<rect x="20" y="0" width="5" height="104" fill="#6d6a64"/><rect x="20" y="30" width="60" height="5" fill="#6d6a64"/><rect x="170" y="0" width="5" height="70" fill="#5a5854"/><path d="M60,104 L80,86 L100,96 L120,82 L150,104z" fill="#5a5854"/>',
+ wreck:'<rect x="30" y="86" width="70" height="6" fill="#4a3a28" transform="rotate(-24 60 90)"/><rect x="40" y="92" width="5" height="16" fill="#3a2a1e" transform="rotate(30 42 96)"/><path d="M120,104 L140,88 L170,98 L190,104z" fill="#3a3330"/><circle cx="150" cy="40" r="14" fill="#6a1a1a" opacity=".5"/><path d="M110,10 L130,40 L120,50" stroke="#111" stroke-width="2" fill="none"/>'};
+const DH_SET=[['sofa','lamp'],['tv','shelf'],['bed','fan'],['table','altar']];
+const DH_RSET={workshop:['bench','pegboard'],sickbay:['beds2'],quarantine:['steeldoor'],depot:['scrap'],kopi:['counter'],garden:['planters'],empty:['box'],gutted:['pipes'],lost:['wreck']};
+function dhRoom(wall,wood,items,curt,noWin){
+  return `<span class="dh" style="--wall:${wall};--wood:${wood};--curt:${curt||'#8e2a3a'}"><span class="dh-b">${noWin?'':'<span class="dh-win"></span>'}</span><span class="dh-f"></span><span class="dh-c"></span><span class="dh-l"></span><span class="dh-r"></span><svg class="dh-furn" viewBox="0 0 200 110" preserveAspectRatio="xMidYMax meet" aria-hidden="true">${items.map(k=>FURN[k]||'').join('')}</svg><span class="dh-glow"></span><span class="dh-shade"></span></span>`}
+function dhKind(k){const c=DH_ROOM[k];return dhRoom(c[0],c[1],DH_RSET[k]||[],'#5a5f66',k==='quarantine'||k==='lost'||k==='gutted')}
+function dhFront(kind){return `<span class="dh dh-front ${kind||''}"><span class="dh-gate"></span><span class="dh-fwin"></span>${kind==='sealed'?'<span class="dh-planks"></span>':''}</span>`}
+// peg dolls: outfit colours from lookOf, a hat for the job, what they carry, and their condition
+const DSKIN={cn:['#f5d0a9','#eec39a','#e8b98a'],ml:['#c98f62','#b47a4e','#a86b42'],in:['#8a5a3a','#7a4a2a','#94603e'],eu:['#f3d3c0','#efc7ad','#e8b98a']};
+const WCAT={broomSpear:'spear',bambooPole:'spear',steelPole:'pole',halberd:'axe',fanGlaive:'axe',changkol:'hoe',knife:'blade',parang:'blade',hammer:'club',golf:'club',baton:'club',caneFlail:'club',umbrella:'club',rifle:'gun',crossbow:'bow',slipperSling:'sling',extinguisher:'ext'};
+const ACAT={helmet:'helm',potHelmet:'pot',riot:'riot',wokShield:'wok',padArmour:'vest',mahjongArmour:'mj'};
+const JOBHAT={guard:'band',lookout:'cap',medic:'med',invent:'hard',garden:'straw',salvage:'flat'};
+function dollSkin(r){const h=H(r.hh);let l=DSKIN[(h&&h.eth)||'cn']||DSKIN.cn;if(r.arch==='helper')l=['#c98f62','#b47a4e'];if(r.arch==='worker')l=['#8a5a3a','#7a4a2a'];return l[r.id%l.length]}
+function dollHair(r){if(r.age>=65)return ['#d6d6d6','#bdbdbd','#e8e8e8'][r.id%3];if(r.arch==='ahbeng')return '#c26a2b';return ['#151515','#2b1d14','#151515','#3b2a20'][r.id%4]}
+function dollParts(r){
+  const old=r.age>=65,kid=r.age<13,a=r.arm&&ACAT[r.arm],w=r.wpn&&WCAT[r.wpn];
+  let m=`<b class="lg"></b><b class="bd"></b>${a==='vest'||a==='mj'?`<b class="av ${a}"></b>`:''}<b class="hd"></b><b class="hr${r.sex==='F'&&!old?' long':''}${r.arch==='ahma'?' bun':''}"></b>`;
+  if(a==='helm'||a==='pot')m+=`<b class="hat ${a}"></b>`;else if(JOBHAT[r.job]&&!r.ward&&!kid)m+=`<b class="hat ${JOBHAT[r.job]}"></b>`;
+  if(r.job==='medic'&&!r.ward)m+='<b class="redx"></b>';
+  if(r.job==='lookout'&&r.tool)m+='<b class="bino"></b>';
+  if(w)m+=`<b class="wp ${w}"></b>`;
+  if(a==='riot'||a==='wok')m+=`<b class="sh ${a}"></b>`;
+  if(old&&!w)m+='<b class="cane"></b>';
+  if(r.hp<40)m+='<b class="bandage"></b>';
+  if(r.leader)m+='<b class="star"></b>';
+  return m}
+
 function sprite(r,i,arr){
   const id=r.id,old=r.age>=65;const n=Array.isArray(arr)&&arr.length?arr.length:1;i=typeof i==='number'?i:0;
-  const cls=['sp'];if(r.san<25)cls.push('mad');if(r.hp<40)cls.push('hurt');
+  const cls=['sp','doll'];if(r.san<25)cls.push('mad');if(r.hp<40)cls.push('hurt');if(r.age<13)cls.push('kid');if(old)cls.push('old');if(r.ward)cls.push('patient');
   const d=(7+(id%6))*(old?1.7:1)*(r.san<25?.4:1);
-  const inf=r.inf&&!r.inf.hidden;const row=(SPR_ROW[r.arch]??15)+(inf?20:0);
-  outfitInit();const oc=outfitClass(SPR_ROW[r.arch]??15,lookOf(r),inf);if(oc)cls.push(oc);
+  const inf=r.inf&&!r.inf.hidden;const row=SPR_ROW[r.arch]??15;const lk=lookOf(r);const [T,B]=outPal(row);
   const jc=JOBSHIRT[r.job]||'transparent';const w=(old?1.1:.6)+(id%3)*.05;
   const s0=(i/n*100).toFixed(2),s1=((i+1)/n*100).toFixed(2);
-  return `<i class="${cls.join(' ')}" title="${esc(r.short)}" data-act="person" data-v="${r.id}" data-o="${(id*1.7).toFixed(1)}" data-ow="${id}" style="--a:calc(${s0}% + 4px);--b:max(calc(${s0}% + 4px), calc(${s1}% - 24px));--d:${d.toFixed(2)}s;--dl:-${((id*1.7)%d).toFixed(2)}s;--w:${w.toFixed(2)}s;--dlw:-${(id%w).toFixed(2)}s;--r:${row};--jc:${jc};--c:${sanCol(r.san)}"></i>`;
+  return `<i class="${cls.join(' ')}" title="${esc(r.short)}" data-act="person" data-v="${r.id}" data-o="${(id*1.7).toFixed(1)}" data-ow="${id}" style="--a:calc(${s0}% + 4px);--b:max(calc(${s0}% + 4px), calc(${s1}% - 24px));--d:${d.toFixed(2)}s;--dl:-${((id*1.7)%d).toFixed(2)}s;--w:${w.toFixed(2)}s;--dlw:-${(id%w).toFixed(2)}s;--jc:${jc};--c:${sanCol(r.san)};--sk:${inf?'#9cc35a':dollSkin(r)};--hr:${dollHair(r)};--tp:${T[lk[0]]};--bt:${B[lk[1]]}">${dollParts(r)}</i>`;
 }
 // zombie sprite: more kinds show up as the outbreak drags on
 const ZED_UNLOCK=[[1,40],[8,41],[15,42],[25,43],[40,44]];
 function zz(n,delay){const d=typeof pday==='function'&&S&&S.outbreakAt!=null?pday():1;const kinds=ZED_UNLOCK.filter(k=>d>=k[0]).map(k=>k[1]);const row=kinds[((n||0)*7+d)%kinds.length]||40;
   const dl=(((n||0)*.37)%9).toFixed(2);
-  return `<span class="zz" title="Zombie" data-o="${dl}" style="--r:${row};animation-delay:-${dl}s"></span>`}
+  const zs={40:['#d8d8c8','#5d6b7a'],41:['#3b6ea5','#2e3440'],42:['#cfd6c4','#4b4b52',' fat'],43:['#1d1d1d','#1d1d1d'],44:['#26324a','#26324a',' riot']}[row]||['#d8d8c8','#5d6b7a'];
+  return `<span class="zz zd${zs[2]||''}" title="Zombie" data-o="${dl}" style="--tp:${zs[0]};--bt:${zs[1]};animation-delay:-${dl}s"><b class="lg"></b><b class="bd"></b><b class="za"></b><b class="hd"></b><b class="hr"></b>${zs[2]===' riot'?'<b class="hat helm"></b>':''}<b class="ze"></b></span>`}
 
 // who is physically in their flat right now: guards/lookouts are at their posts, workers are at their rooms by day
 const BEDS_PER=4;function beds(){return BEDS_PER*Math.max(1,rooms('sickbay'))}
@@ -2007,22 +2173,22 @@ function roomSprites(u){
 }
 function unitTile(u){
   const sel=''; // selection is applied after render, so selecting a flat doesn't rebuild the block
-  if(u.st==='lost')return `<button class="unit st-lost${sel}" data-act="sel" data-v="${u.id}"><span class="uid">${u.id}</span>${zz(u.i+u.lvl)}${(u.i+u.lvl)%2?zz(u.i+u.lvl+1,'-1.3s'):''}</button>`;
-  if(u.st==='unknown')return `<button class="unit st-unknown${sel}" data-act="sel" data-v="${u.id}"><span class="uid">${u.id}</span><span class="q">?</span></button>`;
-  if(u.st==='danger')return `<button class="unit st-danger${sel}" data-act="sel" data-v="${u.id}"><span class="uid">${u.id}</span><span class="unm">Banging</span>${zz(u.lvl+u.i)}</button>`;
-  if(u.st==='gutted')return `<button class="unit st-gutted${sel}" data-act="sel" data-v="${u.id}"><span class="uid">${u.id}</span><span class="unm">Stripped bare</span></button>`;
-  if(u.st==='infested'){const sl=S.infest&&S.infest[u.lvl]&&S.infest[u.lvl].sealed;return sl?`<button class="unit st-sealed${sel}" data-act="sel" data-v="${u.id}"><span class="uid">${u.id}</span><span class="unm">Floor sealed</span><span>🚧🧟</span></button>`:`<button class="unit st-lost${sel}" data-act="sel" data-v="${u.id}"><span class="uid">${u.id}</span><span class="unm">Overrun</span>${zz(u.lvl)}</button>`}
-  if(u.st==='sealed')return `<button class="unit st-sealed${sel}" data-act="sel" data-v="${u.id}"><span class="uid">${u.id}</span><span class="unm">${u.contam?'Contaminated':'Sealed'}</span><span>🚧</span></button>`;
+  if(u.st==='lost')return `<button class="unit st-lost${sel}" data-act="sel" data-v="${u.id}">${dhKind('lost')}<span class="uid">${u.id}</span>${zz(u.i+u.lvl)}${(u.i+u.lvl)%2?zz(u.i+u.lvl+1,'-1.3s'):''}</button>`;
+  if(u.st==='unknown')return `<button class="unit st-unknown${sel}" data-act="sel" data-v="${u.id}">${dhFront()}<span class="uid">${u.id}</span><span class="q">?</span></button>`;
+  if(u.st==='danger')return `<button class="unit st-danger${sel}" data-act="sel" data-v="${u.id}">${dhFront('danger')}<span class="uid">${u.id}</span><span class="unm">Banging</span>${zz(u.lvl+u.i)}</button>`;
+  if(u.st==='gutted')return `<button class="unit st-gutted${sel}" data-act="sel" data-v="${u.id}">${dhKind('gutted')}<span class="uid">${u.id}</span><span class="unm">Stripped bare</span></button>`;
+  if(u.st==='infested'){const sl=S.infest&&S.infest[u.lvl]&&S.infest[u.lvl].sealed;return sl?`<button class="unit st-sealed${sel}" data-act="sel" data-v="${u.id}">${dhFront('sealed')}<span class="uid">${u.id}</span><span class="unm">Floor sealed</span></button>`:`<button class="unit st-lost${sel}" data-act="sel" data-v="${u.id}">${dhKind('lost')}<span class="uid">${u.id}</span><span class="unm">Overrun</span>${zz(u.lvl)}</button>`}
+  if(u.st==='sealed')return `<button class="unit st-sealed${sel}" data-act="sel" data-v="${u.id}">${dhFront('sealed')}<span class="uid">${u.id}</span><span class="unm">${u.contam?'Contaminated':'Sealed'}</span></button>`;
   if(u.st==='empty'){
-    if(u.room){const rm=ROOMS[u.room];const n=u.room==='quarantine'?known().filter(r=>r.quar&&r.qRoom===u.id).length:0;return `<button class="unit room-${u.room}${sel}" data-act="sel" data-v="${u.id}"><span class="uid">${u.id}</span><span class="unm">${rm.e} ${rm.n}</span>${n?`<span class="small">${n} inside</span>`:''}${u.room==='sickbay'?`<span class="small">Beds ${known().filter(r=>r.ward).length}/${beds()}${jobbers('medic').length?' · '+jobbers('medic').length+' medic'+(jobbers('medic').length>1?'s':''):' · no medic'}</span>`:''}${u.room==='quarantine'?`<span class="small">Uses ${u.qUsed||0}/2</span>`:''}${u.room==='depot'?(()=>{const w=staffAssign('depot','salvage')[u.id];return `<span class="small">${u.scrapLeft} scrap left${w?' · '+esc(w.short):''}</span>${w?'':'<span class="small" style="color:#fff3b0;font-weight:700">⚠ Needs a worker</span>'}`})():''}${u.room==='kopi'?`<span class="small">${u.open?'Open · floors '+pad(Math.max(2,u.lvl-2))+'–'+pad(Math.min(S.floors,u.lvl+2)):'⚠ Closed: no supplies'}</span>`:''}${u.room==='garden'?(()=>{const g=gardenAssign()[u.id];return g?`<span class="small">🧑‍🌾 ${esc(g.short)} · +${has(g,'greenfinger')?8:5}/day</span>`:`<span class="small" style="color:#fff3b0;font-weight:700">⚠ Needs a gardener</span>`})():''}${roomSprites(u)}</button>`}
-    return `<button class="unit st-empty${sel}" data-act="sel" data-v="${u.id}"><span class="uid">${u.id}</span><span class="unm">Empty</span><span class="small">${u.looted?'Searched':'Unsearched'}</span></button>`;
+    if(u.room){const rm=ROOMS[u.room];const n=u.room==='quarantine'?known().filter(r=>r.quar&&r.qRoom===u.id).length:0;return `<button class="unit room-${u.room}${sel}" data-act="sel" data-v="${u.id}">${dhKind(u.room)}<span class="uid">${u.id}</span><span class="unm">${rm.e} ${rm.n}</span>${n?`<span class="small">${n} inside</span>`:''}${u.room==='sickbay'?`<span class="small">Beds ${known().filter(r=>r.ward).length}/${beds()}${jobbers('medic').length?' · '+jobbers('medic').length+' medic'+(jobbers('medic').length>1?'s':''):' · no medic'}</span>`:''}${u.room==='quarantine'?`<span class="small">Uses ${u.qUsed||0}/2</span>`:''}${u.room==='depot'?(()=>{const w=staffAssign('depot','salvage')[u.id];return `<span class="small">${u.scrapLeft} scrap left${w?' · '+esc(w.short):''}</span>${w?'':'<span class="small" style="color:#fff3b0;font-weight:700">⚠ Needs a worker</span>'}`})():''}${u.room==='kopi'?`<span class="small">${u.open?'Open · floors '+pad(Math.max(2,u.lvl-2))+'–'+pad(Math.min(S.floors,u.lvl+2)):'⚠ Closed: no supplies'}</span>`:''}${u.room==='garden'?(()=>{const g=gardenAssign()[u.id];return g?`<span class="small">🧑‍🌾 ${esc(g.short)} · +${has(g,'greenfinger')?8:5}/day</span>`:`<span class="small" style="color:#fff3b0;font-weight:700">⚠ Needs a gardener</span>`})():''}${roomSprites(u)}</button>`}
+    return `<button class="unit st-empty${sel}" data-act="sel" data-v="${u.id}">${dhKind('empty')}<span class="uid">${u.id}</span><span class="unm">Empty</span><span class="small">${u.looted?'Searched':'Unsearched'}</span></button>`;
   }
   const h=H(u.hh);const ms=h?members(h):[];
-  if(!ms.length)return `<button class="unit st-empty${sel}" data-act="sel" data-v="${u.id}"><span class="uid">${u.id}</span><span class="unm">Empty</span></button>`;
+  if(!ms.length)return `<button class="unit st-empty${sel}" data-act="sel" data-v="${u.id}">${dhKind('empty')}<span class="uid">${u.id}</span><span class="unm">Empty</span></button>`;
   const light=hasPower()?'':(S.built.lamp?' lampon':' dark');
-  const hk=String(h.id).split('').reduce((a,c)=>a*31+c.charCodeAt(0)>>>0,7),uk=u.lvl*7+u.i*3;const home=' wall'+(hk%6)+' cur'+((hk>>3)%6)+' dec'+(uk%4);
+  const hk=String(h.id).split('').reduce((a,c)=>a*31+c.charCodeAt(0)>>>0,7),uk=u.lvl*7+u.i*3;const wl=DH_WALL[hk%6],room=dhRoom(wl[0],wl[1],DH_SET[uk%4],DH_CURT[(hk>>3)%6]);
   const flags=[];if(ms.some(r=>r.quar))flags.push('🔒');if(ms.some(r=>r.inf&&!r.inf.hidden))flags.push('🦷');if(ms.some(r=>r.hp<50))flags.push('🤕');if(ms.some(r=>r.hun>=50))flags.push('<span title="Someone here is hungry">🍚</span>');if(ms.some(r=>r.thi>=50))flags.push('<span title="Someone here is thirsty">💧</span>');if(ms.some(r=>r.leader))flags.push('⭐');
-  return `<button class="unit st-known${light}${home}${sel}" data-act="sel" data-v="${u.id}"><span class="uid">${u.id}</span><span class="flags">${flags.join('')}</span><span class="unm">${esc(h.name)} <span style="opacity:.65;font-weight:400">${ms.length}</span></span><span class="spr">${ms.filter(atHome).map(sprite).join('')}</span></button>`;
+  return `<button class="unit st-known${light}${sel}" data-act="sel" data-v="${u.id}">${room}<span class="uid">${u.id}</span><span class="flags">${flags.join('')}</span><span class="unm">${esc(h.name)} <span style="opacity:.65;font-weight:400">${ms.length}</span></span><span class="spr">${ms.filter(atHome).map(sprite).join('')}</span></button>`;
 }
 const TANK_SVG='<svg class="tank" viewBox="0 0 36 36" width="36" height="36" aria-label="Water tank"><rect x="6" y="27" width="3" height="9" fill="#3a4050"/><rect x="27" y="27" width="3" height="9" fill="#3a4050"/><rect x="4" y="30" width="28" height="2" fill="#3a4050"/><rect x="3" y="7" width="30" height="21" rx="2" fill="#7d8698"/><ellipse cx="18" cy="7" rx="15" ry="4" fill="#a3abbb"/><rect x="3" y="14" width="30" height="2" fill="#00000026"/><rect x="3" y="21" width="30" height="2" fill="#00000026"/><rect x="28" y="4" width="2" height="24" fill="#5a6274"/><rect x="30" y="8" width="3" height="1.5" fill="#5a6274"/><rect x="30" y="14" width="3" height="1.5" fill="#5a6274"/><rect x="30" y="20" width="3" height="1.5" fill="#5a6274"/></svg>';
 function rainSVG(n){return `<span class="roofthing" title="Rain catchers${n>1?' ×'+n:''}"><svg viewBox="0 0 36 30" width="36" height="30" aria-hidden="true"><rect x="3" y="4" width="2" height="22" fill="#5a6274"/><rect x="31" y="4" width="2" height="22" fill="#5a6274"/><path d="M2,5 H34 L21,16 H15 Z" fill="#4a90d9"/><path d="M2,5 H34 L33,7 H3 Z" fill="#7fb6ea"/><rect x="12" y="19" width="12" height="9" rx="1" fill="#c9d3cf"/><rect x="12" y="19" width="12" height="2" fill="#4fb8ff"/><circle cx="18" cy="17.5" r="1.2" fill="#4fb8ff"/></svg>${n>1?'<b>×'+n+'</b>':''}</span>`}
@@ -2042,16 +2208,16 @@ function renderTower(){
   const wrap=$('#tower-wrap');wrap.className='sky-'+(S.ph>=2?3:S.ph)+(S.weather.type==='haze'?' haze':'');
   const look=lookouts();let h=skylineSVG();
   h+=`<div class="roof"><div class="blkno">${esc(S.blk)}<small>${esc(S.estate)}</small></div><div class="roof-stuff">${sprRow(look,'roofspr')}${S.built.rain?rainSVG(S.built.rain):''}${Object.keys(S.built.fox||{}).length?FOX_SVG:''}${TANK_SVG}${TANK_SVG}</div></div><div class="roof-slab"></div>`;
-  const nl=Math.ceil(S.upf/2);
+  const nl=Math.ceil(S.upf/2);const lu=leader()&&unitOf(leader());const carAt=lu&&lu.lvl>S.front?lu.lvl:S.floors;
   for(let l=S.floors;l>=2;l--){
     const us=S.units.filter(u=>u.lvl===l);const lost=l<=S.front;const line=S.front>0&&l===S.front+1;
     const guards=line?jobbers('guard'):[];
-    const core=lost?zz(l):line?`<span class="line-tag">LINE</span><div class="barbar" title="Barricade ${Math.max(0,Math.round(S.bar.hp))}/${S.bar.max}"><i style="width:${clamp(S.bar.hp/S.bar.max*100,0,100)}%"></i></div>${sprRow(guards.slice(0,3),'corespr',50)}`:`<div class="lift ${S.grid.power?'':'off'}">${S.grid.power?'▲▼':'✕'}</div>`;
+    const core=lost?zz(l):line?`<span class="line-tag">LINE</span><div class="barbar" title="Barricade ${Math.max(0,Math.round(S.bar.hp))}/${S.bar.max}"><i style="width:${clamp(S.bar.hp/S.bar.max*100,0,100)}%"></i></div>${sprRow(guards.slice(0,3),'corespr',50)}`:(S.grid.power&&l===carAt?`<div class="lift car" title="Lift"></div>`:`<span class="lnum ${S.grid.power?'':'off'}">${pad(l)}</span>`);
     h+=`<div class="floor ${lost?'lost':''}"><div class="lvl">${pad(l)}</div><div class="side">${us.slice(0,nl).map(unitTile).join('')}</div><div class="core">${core}</div><div class="side">${us.slice(nl).map(unitTile).join('')}</div></div>`;
   }
   const g=S.front===0?jobbers('guard'):[];
   h+=`<div class="voiddeck"><div class="lvl">01</div><div class="vd-in ${S.front>0?'lost':''}">${S.front>0?`<span class="vd-label">VOID DECK · OVERRUN</span><span>${zz(0)}${zz(1,'-1s')}${zz(2,'-2s')}</span>`:
-    `<span class="vd-label">VOID DECK</span><div class="shutter">${isOut()?`<span class="small" style="color:#ffffffa6">Shutter ${Math.max(0,Math.round(S.bar.hp))}/${S.bar.max}</span><div class="barbar"><i style="width:${clamp(S.bar.hp/S.bar.max*100,0,100)}%"></i></div>`:(g.length?'':'<span class="small" style="color:#ffffffa6">Letterboxes · bicycle bay · chess tables</span>')}</div>${sprRow(g,'vdspr')}`}</div></div>`;
+    `<span class="vd-floor"></span><span class="vd-lb"></span><svg class="vd-bike" viewBox="0 0 70 40" aria-hidden="true"><circle cx="14" cy="28" r="11" fill="none" stroke="#c0392b" stroke-width="3"/><circle cx="56" cy="28" r="11" fill="none" stroke="#c0392b" stroke-width="3"/><path d="M14,28 L30,10 L48,10 L56,28 M30,10 L36,28 L48,10" stroke="#c0392b" stroke-width="3" fill="none"/></svg><span class="vd-shut" style="--hp:${isOut()?clamp(S.bar.hp/S.bar.max,0,1):1}"></span><span class="vd-label">VOID DECK</span><div class="shutter">${isOut()?`<span class="small" style="color:#ffffffa6">Shutter ${Math.max(0,Math.round(S.bar.hp))}/${S.bar.max}</span><div class="barbar"><i style="width:${clamp(S.bar.hp/S.bar.max*100,0,100)}%"></i></div>`:(g.length?'':'<span class="small" style="color:#ffffffa6">Letterboxes · bicycle bay · chess tables</span>')}</div>${sprRow(g,'vdspr')}`}</div></div>`;
   const zc=isOut()?Math.min(14,Math.floor(Math.sqrt(pday())*2)):0;
   h+=`<div class="horde">${zc?Array.from({length:zc},(_, i)=>zz(i,'-'+(i*.37).toFixed(2)+'s')).join(''):(alertLvl()>=2?'<span style="color:#ddd">Queues at the supermarket</span>':'')}</div><div class="road"></div>`;
   h+=`<div class="ground">${Object.entries(DEST).filter(([k])=>destOk(k)).map(([k,d])=>{const out=S.exps.filter(e=>e.dest===k);const fx=(S.built.fox||{})[k];return `<button class="site ${UI.tab==='outside'&&UI.dest===k?'on':''}" data-act="site" data-v="${k}"><b>${d.e}</b>${fx?'<span class="fox" title="'+(fx===2?'Zipline':'Flying fox')+'">🪢</span>':''}${({park:'Park',police:'Police centre'})[k]||d.n}${k==='market'?`<span class="mono">${S.market<1?'empty':'stock '+Math.round(S.market)+'%'}</span>`:''}${k==='far'?`<span class="mono">${(S.far==null?100:S.far)<1?'empty':'stock '+Math.round(S.far==null?100:S.far)+'%'}</span>`:''}${out.length?`<span class="mono">team out (${out[0].team.length})</span>`:''}</button>`}).join('')}</div>`;
